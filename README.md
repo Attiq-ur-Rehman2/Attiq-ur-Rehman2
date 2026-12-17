@@ -6,19 +6,19 @@
 </p>
 
 <p align="center">
-📍 Lahore, Punjab &nbsp;|&nbsp; 📧 atteq2428@gmail.com &nbsp;|&nbsp; 📱 +92 311 4273300 &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/attiq-ur-rehman-b95566453">LinkedIn</a>
+📍 Lahore, Punjab &nbsp;|&nbsp; 📧 atteq2428@gmail.com &nbsp;|&nbsp; 📱 +92 311 4273300 &nbsp;|&nbsp; <a href="www.linkedin.com/in/attiq-ur-rehman-ghl">LinkedIn</a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-GoHighLevel practitioner and Computer Science graduate with hands-on practice in CRM configuration, pipelines, booking calendars, funnels, websites and SEO setup.
+GoHighLevel specialist and Computer Science graduate with hands-on practice in CRM configuration, pipelines, booking calendars, funnels, websites, and SEO setup.
 
 - 🗂️ Setting up sub-accounts, contacts, custom fields and custom objects
 - 📊 Building sales pipelines and tracking opportunities
 - 🌐 Designing websites, landing pages and multi-step funnels
-- 📅 Configuring calendars, forms and appointment booking
+- 📅 Configuring calendars, forms, and appointment booking
 - 📣 Practising email campaigns and social planning
 - 🎯 Seeking an entry-level GHL role or internship
 
@@ -34,7 +34,6 @@ GoHighLevel practitioner and Computer Science graduate with hands-on practice in
 | **Booking & Capture** | ![Calendars](https://img.shields.io/badge/Calendars-D9480F?style=for-the-badge) ![Forms](https://img.shields.io/badge/Forms_%26_Surveys-D9480F?style=for-the-badge) |
 | **Marketing** | ![Email](https://img.shields.io/badge/Email_Campaigns-C2255C?style=for-the-badge) ![Social](https://img.shields.io/badge/Social_Planner-C2255C?style=for-the-badge) ![Brand](https://img.shields.io/badge/Brand_Board-C2255C?style=for-the-badge) |
 | **SEO & Assets** | ![SEO](https://img.shields.io/badge/SEO_Settings-495057?style=for-the-badge) ![QR](https://img.shields.io/badge/QR_Codes-495057?style=for-the-badge) |
-| **Technical Basics** | ![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-222222?style=for-the-badge) ![Cloud](https://img.shields.io/badge/Cloud-222222?style=for-the-badge) |
 
 ---
 
@@ -68,7 +67,9 @@ GoHighLevel practitioner and Computer Science graduate with hands-on practice in
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/attiq-ur-rehman-b95566453)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](www.linkedin.com/in/
+attiq-ur-rehman-ghl
+)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge)](mailto:atteq2428@gmail.com)
 
 <p align="center"><i>Capture the lead. Automate the follow-up. Book the appointment.</i></p>
