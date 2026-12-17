@@ -34,6 +34,7 @@ GoHighLevel specialist and Computer Science graduate with hands-on practice in C
 | **Booking & Capture** | ![Calendars](https://img.shields.io/badge/Calendars-D9480F?style=for-the-badge) ![Forms](https://img.shields.io/badge/Forms_%26_Surveys-D9480F?style=for-the-badge) |
 | **Marketing** | ![Email](https://img.shields.io/badge/Email_Campaigns-C2255C?style=for-the-badge) ![Social](https://img.shields.io/badge/Social_Planner-C2255C?style=for-the-badge) ![Brand](https://img.shields.io/badge/Brand_Board-C2255C?style=for-the-badge) |
 | **SEO & Assets** | ![SEO](https://img.shields.io/badge/SEO_Settings-495057?style=for-the-badge) ![QR](https://img.shields.io/badge/QR_Codes-495057?style=for-the-badge) |
+| **AI & Chatbot Tools** | ![ChatGPT](https://img.shields.io/badge/ChatGPT-0B7285?style=for-the-badge) ![Conversation AI](https://img.shields.io/badge/GHL_Conversation_AI_(Learning)-0B7285?style=for-the-badge) ![Chatbots](https://img.shields.io/badge/AI_Chatbots-0B7285?style=for-the-badge) ![Chat Widgets](https://img.shields.io/badge/Website_Chat_Widgets-0B7285?style=for-the-badge) ![Lead Qualification](https://img.shields.io/badge/Lead_Qualification_Automation-0B7285?style=for-the-badge) ![Voice AI](https://img.shields.io/badge/Voice_AI_(Learning)-0B7285?style=for-the-badge) |
 | **Technical Basics** | ![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-222222?style=for-the-badge) ![Cloud](https://img.shields.io/badge/Cloud-222222?style=for-the-badge) |
 
 ---
